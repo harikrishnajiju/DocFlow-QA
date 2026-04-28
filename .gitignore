@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Data and SQLite
+data/uploads/*
+data/faiss_index/*
+data/logs/*
+!data/uploads/.gitkeep
+!data/faiss_index/.gitkeep
+!data/logs/.gitkeep
+
+# Ignore OS files
+.DS_Store
